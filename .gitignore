@@ -12,3 +12,5 @@ node_g
 .benchmark_reports
 /.project
 /.cproject
+config.bat
+node_modules
