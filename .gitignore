@@ -36,3 +36,5 @@ ipch/
 /dist-osx
 /npm.wxs
 /tools/msvs/npm.wixobj
+config.bat
+node_modules
